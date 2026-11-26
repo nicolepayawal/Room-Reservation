@@ -1,0 +1,394 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "VT323", monospace;
+}
+body {
+  background: #fff;
+  color: #111;
+  font-size: 21px;
+}
+a {
+  color: inherit;
+}
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 220px;
+  height: 100vh;
+  background: #111;
+  color: #fff;
+  overflow: auto;
+}
+.system-name {
+  padding: 28px 18px;
+  color: #ffc328;
+  font-size: 28px;
+  line-height: 1.2;
+  border-bottom: 2px solid #ffc328;
+}
+.menu-title {
+  padding: 22px 18px 8px;
+  color: #ffc328;
+  font-size: 19px;
+  text-transform: uppercase;
+}
+.sidebar a {
+  display: block;
+  padding: 13px 18px;
+  text-decoration: none;
+  border-left: 5px solid transparent;
+}
+.sidebar a:hover,
+.sidebar a.active {
+  background: #ffc328;
+  color: #111;
+  border-left-color: #fff;
+}
+.main {
+  margin-left: 220px;
+  padding: 28px;
+}
+.header {
+  margin-bottom: 22px;
+  padding-bottom: 14px;
+  border-bottom: 2px solid #111;
+}
+.header h1,
+.header h2 {
+  font-size: 30px;
+  font-weight: normal;
+}
+.welcome {
+  border: 2px solid #111;
+  padding: 22px;
+  margin-bottom: 24px;
+}
+.welcome h2 {
+  font-size: 35px;
+  margin-bottom: 10px;
+}
+.welcome p {
+  line-height: 1.35;
+}
+.section-title {
+  font-size: 27px;
+  margin: 20px 0 14px;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 14px;
+  margin: 18px 0;
+}
+.card {
+  border: 2px solid #111;
+  padding: 17px;
+  background: #fff;
+  box-shadow: 4px 4px #ffc328;
+}
+.card p {
+  font-size: 20px;
+}
+.card h2 {
+  font-size: 40px;
+  margin-top: 9px;
+}
+.panel {
+  border: 2px solid #111;
+  padding: 18px;
+  margin: 18px 0;
+  background: #fff;
+}
+.panel h2,
+.panel h3 {
+  font-size: 27px;
+  margin-bottom: 15px;
+  font-weight: normal;
+}
+.table-wrap {
+  overflow-x: auto;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 600px;
+}
+th {
+  background: #111;
+  color: #ffc328;
+  text-align: left;
+  padding: 12px;
+  border: 1px solid #111;
+}
+td {
+  padding: 11px;
+  border-bottom: 1px solid #ccc;
+}
+tr:hover td {
+  background: #fff8df;
+}
+button,
+.btn {
+  display: inline-block;
+  border: 2px solid #111;
+  background: #ffc328;
+  color: #111;
+  padding: 9px 14px;
+  font-size: 21px;
+  text-decoration: none;
+  cursor: pointer;
+}
+button:hover,
+.btn:hover {
+  background: #111;
+  color: #ffc328;
+}
+.btn-dark {
+  background: #111;
+  color: #ffc328;
+}
+.form-group {
+  margin: 14px 0;
+}
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+}
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #111;
+  background: #fff;
+  font-size: 21px;
+}
+.actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 12px 0;
+}
+.message {
+  padding: 12px;
+  border: 2px solid #111;
+  margin: 12px 0;
+}
+.footer {
+  margin-top: 30px;
+  border-top: 2px solid #111;
+  padding-top: 12px;
+  font-size: 18px;
+}
+.status {
+  display: inline-block;
+  padding: 4px 8px;
+  border: 1px solid #111;
+  background: #ffc328;
+  color: #111;
+}
+.inline-form {
+  display: inline;
+}
+.empty {
+  padding: 18px;
+  text-align: center;
+}
+.small {
+  font-size: 18px;
+}
+@media (max-width: 700px) {
+  .sidebar {
+    width: 165px;
+  }
+  .main {
+    margin-left: 165px;
+    padding: 15px;
+  }
+  .cards {
+    grid-template-columns: 1fr;
+  }
+  .system-name {
+    font-size: 23px;
+  }
+  .table-wrap table {
+    min-width: 600px;
+  }
+}
+
+.table-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+.table-actions .action-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 64px;
+  padding: 6px 10px;
+  background: #ffc328;
+  color: #111;
+  border: 1px solid #111;
+  text-decoration: none;
+  font-size: 19px;
+  line-height: 1;
+}
+.table-actions .action-btn:hover {
+  background: #111;
+  color: #ffc328;
+}
+td.actions-cell {
+  min-width: 220px;
+  text-align: center;
+}
+.home-btn {
+  display: inline-block;
+  background: #ffc328;
+  color: #111;
+  border: 2px solid #111;
+  padding: 8px 13px;
+  text-decoration: none;
+}
+.home-btn:hover {
+  background: #111;
+  color: #ffc328;
+}
+
+.public-page {
+  min-height: 100vh;
+  background: #f7f7f7;
+  padding: 30px 16px;
+}
+.public-main {
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+}
+.public-header {
+  text-align: center;
+  margin: 0 auto 22px;
+  padding: 18px 10px;
+}
+.public-header h1 {
+  font-size: 46px;
+  font-weight: normal;
+  margin: 5px 0;
+}
+.public-header p {
+  font-size: 21px;
+}
+.public-eyebrow {
+  font-size: 17px;
+  letter-spacing: 2px;
+  color: #765500;
+}
+.public-panel {
+  padding: 24px;
+  box-shadow: 5px 5px #ffc328;
+}
+.public-panel h2 {
+  font-size: 28px;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 8px;
+  margin: 8px 0 16px;
+}
+.public-panel .form-section-title {
+  margin-top: 28px;
+}
+.public-message {
+  max-width: 760px;
+  background: #fff8df;
+}
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+.booking-estimate {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin: 22px 0;
+  padding: 16px;
+  border: 2px dashed #111;
+  background: #fff8df;
+}
+.booking-estimate span {
+  font-size: 19px;
+}
+.booking-estimate strong {
+  font-size: 36px;
+  font-weight: normal;
+}
+.booking-estimate small {
+  font-size: 17px;
+}
+.booking-note {
+  padding: 14px;
+  margin: 18px 0;
+  background: #f3f3f3;
+  border-left: 5px solid #ffc328;
+  line-height: 1.35;
+}
+.public-footer {
+  text-align: center;
+  margin: 18px 0;
+  color: #555;
+}
+.confirmation-number {
+  padding: 16px;
+  text-align: center;
+  background: #111;
+  color: #fff;
+  margin-bottom: 18px;
+}
+.confirmation-number span,
+.confirmation-number strong {
+  display: block;
+}
+.confirmation-number strong {
+  font-size: 42px;
+  color: #ffc328;
+  font-weight: normal;
+}
+.confirmation-status {
+  margin: 12px 0 24px;
+  text-align: center;
+}
+.confirmation-total {
+  margin-top: 22px;
+}
+.section-heading-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.section-heading-row .section-title {
+  margin: 20px 0 14px;
+}
+@media (max-width: 700px) {
+  .public-page {
+    padding: 16px 10px;
+  }
+  .public-header h1 {
+    font-size: 36px;
+  }
+  .public-panel {
+    padding: 15px;
+  }
+  .form-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .section-heading-row {
+    align-items: flex-start;
+  }
+}
